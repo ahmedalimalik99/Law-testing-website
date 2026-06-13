@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Consultation | Vanguard &amp; Co.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-tint": "#515f78",
+                    "on-surface": "#191c1d",
+                    "on-surface-variant": "#44474d",
+                    "secondary-fixed": "#ffdea5",
+                    "secondary-container": "#fed488",
+                    "primary": "#000000",
+                    "outline-variant": "#c5c6cd",
+                    "inverse-primary": "#b9c7e4",
+                    "inverse-surface": "#2e3132",
+                    "on-primary-container": "#76849f",
+                    "surface-bright": "#f8f9fa",
+                    "tertiary": "#000000",
+                    "on-tertiary-container": "#798499",
+                    "surface-dim": "#d9dadb",
+                    "on-background": "#191c1d",
+                    "primary-fixed-dim": "#b9c7e4",
+                    "on-primary-fixed-variant": "#39475f",
+                    "on-tertiary-fixed": "#111c2c",
+                    "on-primary-fixed": "#0d1c32",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#bcc7dd",
+                    "on-secondary-fixed": "#261900",
+                    "tertiary-fixed": "#d8e3fa",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary": "#775a19",
+                    "secondary-fixed-dim": "#e9c176",
+                    "surface-container-highest": "#e1e3e4",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "primary-container": "#0d1c32",
+                    "on-secondary-container": "#785a1a",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d6e3ff",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "outline": "#75777e",
+                    "surface-container": "#edeeef",
+                    "tertiary-container": "#111c2c",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f8f9fa",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "container-max": "1200px",
+                    "section-padding": "120px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "label-lg": ["Inter"],
+                    "headline-sm": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["EB Garamond"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-minimal {
+            border: none;
+            border-bottom: 1px solid #75777e;
+            background: transparent;
+            border-radius: 0;
+            padding-left: 0;
+            transition: border-color 0.3s ease;
+        }
+        .form-input-minimal:focus {
+            box-shadow: none;
+            border-bottom: 1px solid #775a19;
+            outline: none;
+        }
+        .hero-pattern {
+            background-color: #f8f9fa;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23775a19' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/95 dark:bg-inverse-surface/95 border-b border-outline-variant dark:border-outline backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md uppercase tracking-widest text-primary dark:text-inverse-primary">
+                Vanguard &amp; Co.
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary transition-all" href="#">Practice Areas</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary transition-all" href="#">Attorneys</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary transition-all" href="#">Our Heritage</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary transition-all" href="#">Insights</a>
+</div>
+<button class="px-6 py-3 bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-widest hover:opacity-80 transition-opacity">
+                Request Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative py-section-padding hero-pattern overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 items-center gap-gutter">
+<div class="z-10">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-[0.2em] mb-4 block">Connect With Excellence</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-8 max-w-lg">Strategic counsel for a changing world.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Whether navigating complex international litigation or securing a legacy, Vanguard &amp; Co. provides the rigorous advocacy required for your most critical legal matters.
+                    </p>
+</div>
+<div class="relative h-[600px] hidden md:block">
+<img class="w-full h-full object-cover shadow-2xl rounded-sm" data-alt="A sophisticated architectural photograph of a sleek New York skyscraper reflecting the golden hour sunlight. The image captures the upper tiers of a modern corporate building against a clear, deep blue sky, evoking a sense of power, stability, and high-stakes professionalism. The lighting is crisp and high-contrast, emphasizing the glass and steel textures in a luxurious, corporate editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwf9q-SzPsETLHkRhB0cMlKRL_ijgze1B5GO_RXKPx7s7UjJs0GackH9SIiZ8-qx6X5t698siAwT8WeHffhn21KqiWeVjcOHx1ABDJ9iC9ZiNhHyO28pQCT1DfytOa_ugBqYj7jJykgDR1RkEr9A1y8-Zmt5LGlq6q0y6j54lc3XCUohcLUv8VVZS_Zr2Cwr_GhW-JfpzVEjwOwgnBDdndqibSDWMtAs_2xfwMP92We9UUG1_TgcAoQGLQttGkvnwPHv2dl238E11k"/>
+</div>
+</div>
+</section>
+<!-- Contact Form & Details Section -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left: Direct Contact Information -->
+<div class="lg:col-span-4 space-y-16">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Headquarters</h2>
+<address class="not-italic space-y-4 font-body-md text-body-md text-on-surface-variant">
+<p class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 0;">location_on</span>
+<span>750 Lexington Avenue,<br/>New York, NY 10022</span>
+</p>
+<p class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 0;">call</span>
+<a class="hover:text-secondary transition-colors" href="tel:+12125550198">+1 (212) 555-0198</a>
+</p>
+<p class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 0;">mail</span>
+<a class="hover:text-secondary transition-colors" href="mailto:contact@vanguard-co.com">contact@vanguard-co.com</a>
+</p>
+</address>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-primary uppercase tracking-widest mb-6">Global Presence</h3>
+<div class="space-y-4">
+<div class="border-l-2 border-outline-variant pl-4 py-1 hover:border-secondary transition-colors group cursor-default">
+<p class="font-label-lg text-label-lg text-primary">London</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Mayfair District</p>
+</div>
+<div class="border-l-2 border-outline-variant pl-4 py-1 hover:border-secondary transition-colors group cursor-default">
+<p class="font-label-lg text-label-lg text-primary">Hong Kong</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Central Plaza</p>
+</div>
+<div class="border-l-2 border-outline-variant pl-4 py-1 hover:border-secondary transition-colors group cursor-default">
+<p class="font-label-lg text-label-lg text-primary">Geneva</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Quai de l'Ile</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Consultation Form -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-8 md:p-12 border border-outline-variant/30 shadow-sm">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Initial Consultation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Please provide a brief overview of your matter. Our partners review all inquiries within 24 hours.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-10">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="first_name">First Name</label>
+<input class="form-input-minimal font-body-md text-body-md" id="first_name" placeholder="John" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="last_name">Last Name</label>
+<input class="form-input-minimal font-body-md text-body-md" id="last_name" placeholder="Sterling" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="email">Professional Email</label>
+<input class="form-input-minimal font-body-md text-body-md" id="email" placeholder="j.sterling@firm.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="phone">Phone Number</label>
+<input class="form-input-minimal font-body-md text-body-md" id="phone" placeholder="+1 212 555 0100" type="tel"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="practice">Practice Area</label>
+<select class="form-input-minimal font-body-md text-body-md appearance-none" id="practice">
+<option disabled="" selected="" value="">Select Interest</option>
+<option value="corporate">Corporate &amp; Securities</option>
+<option value="litigation">International Litigation</option>
+<option value="wealth">Private Wealth Management</option>
+<option value="realestate">Commercial Real Estate</option>
+<option value="other">Other Inquiry</option>
+</select>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider" for="message">Matter Overview</label>
+<textarea class="form-input-minimal font-body-md text-body-md resize-none" id="message" placeholder="Briefly describe your legal requirements..." rows="4"></textarea>
+</div>
+<div class="md:col-span-2 flex justify-end items-center gap-8 mt-4">
+<span class="font-body-md text-body-md text-on-surface-variant italic">All communications are privileged and confidential.</span>
+<button class="px-10 py-4 bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-widest hover:opacity-90 transition-all flex items-center gap-3" type="submit">
+                                    Submit Inquiry
+                                    <span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300;">arrow_right_alt</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="h-[500px] relative">
+<div class="w-full h-full bg-surface-container-high flex items-center justify-center grayscale overflow-hidden" data-location="New York City Midtown" style="">
+<img class="w-full h-full object-cover opacity-60" data-alt="A detailed, high-contrast aerial map view of Midtown Manhattan, NYC. The image shows the iconic grid pattern of New York streets with Central Park visible in the distance. The lighting is bright and clear, reflecting a light-mode corporate aesthetic with a professional slate-grey and navy blue color cast. The scene is majestic and orderly, reinforcing the firm's prestigious location and authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFaoKmn3_gqNIbLWqjUKXtMWPJaXPV0rkYZ2lWdLSIzBdBMAzQQK33hppEKJzN6qrtAzSNvQ8ZFUk-8RPWm00Gvb7dzpoU7etCVi8CMIOjF3t3C2CntGVmGXa4PS6J7mtfr6k3NZyoLordQJXQCqE5BpiZS7L43TmiCtmkbtCgUgjWFDIDvtEY1iKWtoTovrqEfsqM6mjmLuOoQ_7jSH53viaP1Z0fJp06xU1o0ZMnXNh82p8mDbNkIv-OCQ5dUX3G9YIR8oiT5E7R"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-surface p-6 shadow-xl border border-outline-variant flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<p class="font-label-lg text-label-lg text-primary">Vanguard &amp; Co. NY</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding bg-surface-container-lowest dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4 space-y-6">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-on-surface">Vanguard &amp; Co.</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Legal excellence defined by precision, integrity, and an unwavering commitment to our clients' success across the globe.
+                </p>
+</div>
+<div class="md:col-span-2 space-y-4">
+<h4 class="font-label-lg text-label-lg text-primary mb-4 uppercase">Practice</h4>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Corporate</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Litigation</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Wealth</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 space-y-4">
+<h4 class="font-label-lg text-label-lg text-primary mb-4 uppercase">About</h4>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Attorneys</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Heritage</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<div class="md:col-span-4 flex flex-col justify-between items-end">
+<div class="flex gap-6 mb-8">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+<div class="text-right space-y-4">
+<div class="flex gap-4 justify-end">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Legal Notice</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Accessibility</a>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">© 2024 Vanguard &amp; Co. LLP. Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for form labels
+        document.querySelectorAll('.form-input-minimal').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.previousElementSibling.classList.add('text-secondary');
+            });
+            input.addEventListener('blur', () => {
+                input.previousElementSibling.classList.remove('text-secondary');
+            });
+        });
+    </script>
+</body></html>

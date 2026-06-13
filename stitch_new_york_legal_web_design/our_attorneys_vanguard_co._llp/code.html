@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Attorneys | Vanguard & Co. LLP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .attorney-card:hover .attorney-image {
+            transform: scale(1.03);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #775a19;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-tint": "#515f78",
+                        "on-surface": "#191c1d",
+                        "on-surface-variant": "#44474d",
+                        "secondary-fixed": "#ffdea5",
+                        "secondary-container": "#fed488",
+                        "primary": "#000000",
+                        "outline-variant": "#c5c6cd",
+                        "inverse-primary": "#b9c7e4",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-container": "#76849f",
+                        "surface-bright": "#f8f9fa",
+                        "tertiary": "#000000",
+                        "on-tertiary-container": "#798499",
+                        "surface-dim": "#d9dadb",
+                        "on-background": "#191c1d",
+                        "primary-fixed-dim": "#b9c7e4",
+                        "on-primary-fixed-variant": "#39475f",
+                        "on-tertiary-fixed": "#111c2c",
+                        "on-primary-fixed": "#0d1c32",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#bcc7dd",
+                        "on-secondary-fixed": "#261900",
+                        "tertiary-fixed": "#d8e3fa",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary": "#775a19",
+                        "secondary-fixed-dim": "#e9c176",
+                        "surface-container-highest": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "primary-container": "#0d1c32",
+                        "on-secondary-container": "#785a1a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "outline": "#75777e",
+                        "surface-container": "#edeeef",
+                        "tertiary-container": "#111c2c",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "container-max": "1200px",
+                        "section-padding": "120px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "label-lg": ["Inter"],
+                        "headline-sm": ["EB Garamond"],
+                        "display-lg": ["EB Garamond"],
+                        "headline-lg": ["EB Garamond"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["EB Garamond"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/95 dark:bg-inverse-surface/95 border-b border-outline-variant dark:border-outline backdrop-blur-md shadow-sm h-20">
+<nav class="flex justify-between items-center h-full px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md uppercase tracking-widest text-primary dark:text-inverse-primary">
+                Vanguard & Co.
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-300 font-label-lg text-label-lg" href="#">Practice Areas</a>
+<a class="text-primary dark:text-on-primary border-b-2 border-secondary font-bold pb-1 font-label-lg text-label-lg" href="#">Attorneys</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-300 font-label-lg text-label-lg" href="#">Our Heritage</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-300 font-label-lg text-label-lg" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 font-label-lg text-label-lg hover:bg-secondary transition-all duration-300 rounded-none uppercase tracking-wider">
+                Request Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-section-padding">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop mb-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-8">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-[0.2em] mb-4 block">Our Expertise</span>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-6">Distinguished Counsel for a Complex World.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Our attorneys are recognized leaders in their fields, committed to providing the highest level of legal advocacy and strategic guidance for corporate entities and private estates.
+                    </p>
+</div>
+<div class="md:col-span-4 flex justify-end">
+<div class="text-right">
+<div class="font-headline-md text-headline-md text-primary">120+</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase">World-Class Attorneys</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Search & Filter System -->
+<section class="sticky top-20 z-40 bg-surface/90 backdrop-blur-md border-y border-outline-variant py-6">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row gap-6 items-center">
+<!-- Search Input -->
+<div class="relative w-full md:w-1/3 group">
+<span class="material-symbols-outlined absolute left-0 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-secondary transition-colors">search</span>
+<input class="w-full pl-8 pr-4 py-2 bg-transparent border-b border-outline-variant focus:border-secondary outline-none font-body-md transition-all placeholder:text-outline-variant" placeholder="Search by name or keyword" type="text"/>
+</div>
+<!-- Filters -->
+<div class="flex flex-wrap items-center gap-4 w-full md:w-2/3 md:justify-end">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-outline uppercase">Filter by:</span>
+<select class="bg-transparent border border-outline-variant px-4 py-2 font-label-md text-label-md text-on-surface focus:border-secondary outline-none">
+<option>Position (All)</option>
+<option>Partner</option>
+<option>Senior Associate</option>
+<option>Associate</option>
+<option>Of Counsel</option>
+</select>
+</div>
+<div class="flex items-center gap-2">
+<select class="bg-transparent border border-outline-variant px-4 py-2 font-label-md text-label-md text-on-surface focus:border-secondary outline-none">
+<option>Practice Area (All)</option>
+<option>Corporate Law</option>
+<option>Intellectual Property</option>
+<option>Real Estate</option>
+<option>Litigation</option>
+<option>Private Wealth</option>
+</select>
+</div>
+<button class="flex items-center gap-2 font-label-md text-label-md text-secondary hover:text-primary transition-colors uppercase">
+<span class="material-symbols-outlined text-[18px]">filter_list</span> Clear Filters
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Attorneys Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop mt-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-x-gutter gap-y-16">
+<!-- Profile Card 1 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A professional portrait of a senior male law partner in a tailored navy blue suit, standing in a sunlit corner of a high-rise office in Manhattan. The lighting is soft and cinematic, highlighting sophisticated textures and a confident expression. The background features a soft-focus view of the New York skyline, reinforcing an atmosphere of authority, heritage, and modern legal excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByr9mVP35dURQPWsXtY8PtHq3PpYC7D0M2tffx6ozJuGGiRIPkBDfSwIAdKnAOs9qZM9sh79TyQo5usPUVcY3725XRWiAv6-JB0UAx93JuW8ZeKdMhjFMPgIR7O6FY3L68UcYR66-3xGrNaq3H8-v-swl6J1LQVINDoW6D6TP8aLNqcYe5u21rva1bQI1_rtyYGxivwEs9fwZ7Hkw7XXoadNy7U5npYZt8YPP7xax0-WqowjA2YYaCcIeNcqBniZwxP0Pgh2U4Cdyh"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Alexander Vanguard</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Managing Partner</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Corporate Mergers</span>
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Private Equity</span>
+</div>
+</article>
+<!-- Profile Card 2 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A striking portrait of a professional female attorney in her late 40s, wearing an elegant gray blazer, posing in a sophisticated wood-paneled law library. The lighting is high-contrast and refined, casting a professional glow that conveys intellectual rigor. The color palette is composed of warm wood tones and professional slates, creating a mood of unwavering stability and deep experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZzbLF9PauFtKEexlpuNb3w8a1i6EQCpxjVYcvlbQFEtn-fF4S5iVKMfefmRVbiiFDGXiVpn6hKnSsdYdEl2Lewyefa-8p1Ws7fz9yKIk7KHMthO6oGKspdeEyZtPNrjhBg9aPMrjg7cNDsNWCRMAZwxrDL8B9meqndKWtQFaoughTn95sebjX0aagtIwuwYD-hwkifCi9HbZHxFbbAZSmRc0qheTK47773EGkewoaDHZG-tg28Eg2tG0PmzoXgXwAno2oiibU528e"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Eleanor Sterling</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Senior Partner</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">International Arbitration</span>
+</div>
+</article>
+<!-- Profile Card 3 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A portrait of a male attorney in a charcoal suit, sitting at a minimalist marble desk with a focused and professional demeanor. The architectural setting is sleek and modern, with large windows overlooking a blurred urban environment. The photography uses a shallow depth of field and cold, clean lighting to emphasize the firm's elite and deliberate corporate identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV-4iYJ9duGKwkIf9F-MSaayl5qZIsAE71U003XyvDw1WYiwIl-ggL36aM2Xr-i73221dUbqwRNcJEJv3wgyXSs5ZvwrGEe2deCn-Hpnc0RxMiTBr7orcKftiGvGWJb2eoaIcBy4EJidA8W0GW79tQTcnDA5G7kc76cOBoTRv1njoDwPfBBOWUWv-aevCB_j-f-_9gCq9TRU-8a9xV0bZUBm-7PQaomqq4nLk2dD_DC4tVDl-c4N6gIkSyyWY_dt1X5wQvWTf_NuTf"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Julian Thorne</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Partner</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Intellectual Property</span>
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Tech Litigation</span>
+</div>
+</article>
+<!-- Profile Card 4 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A high-end professional portrait of a female associate attorney with a bright, intelligent gaze, dressed in a sophisticated beige power suit. The setting is a minimalist white-walled gallery space with subtle architectural shadows. The aesthetic is clean, bright, and modern, using a palette of white, beige, and gold accents to reflect luxury and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy5o4qhL2y0P1ECZi3034vNlf0OYEeqzlQvoFwDkTjuGtdS-PJmkRbqmavyvytAl9fDsFBKiloRS6mLGZxuv9evMY_G2Ov6BzsrZadJz-By9OajlSPBLiqFd4xPI-Dl59WgNLCvEBkIG9xfsci8HODIQfmlK3hE2e4XElv0bZPAEeMYB7PMr1qLxbn7TQCuRNWuyj7Zx7StFVogA_b6XpYqnuCdOCvBfko-kDs6BYYpwqxVbMlImPHGIurkVIND2RQ5mwhMFM4UOWF"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Clara Montgomery</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Senior Associate</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Asset Protection</span>
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Tax Law</span>
+</div>
+</article>
+<!-- Profile Card 5 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A portrait of a male partner in his 50s with distinguished graying hair, wearing a high-end tailored pinstripe suit. He is standing against a dark slate background with dramatic, focused lighting that emphasizes gravity and authority. The visual style is editorial and timeless, avoiding gimmicks for a feeling of unwavering stability and intellectual rigor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDFeO0lw5gcw20ERI8YMsST9Zn_RGkpxwsXXe1O3-ZpCheGwFxi5pZvsPzEzBsGMl3Z_sCQ5UqW5hhVFCVMcjB17UD_Qi6swbPvMddNMKrHhExAKHZw2D872yMXVJ8qs7opWOzJg69EekbP_5yn_pg2uHGs9wHdbs_cyAIpb4KVYm2VYzWLyrsArRXHXUinG6jvRpmpi9KwHpMO_txGW1HqMrrazLRLtCU5UAfws2q2J5LXfHdPm7jZnsNHdROmO2z-qj9LbG8DzmV"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Marcus Holloway</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Partner</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Real Estate Finance</span>
+</div>
+</article>
+<!-- Profile Card 6 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A professional portrait of a female attorney in a sharp black blazer, standing in a bright, modern corridor with glass walls and steel accents. The lighting is clean and airy, reinforcing an elite corporate feel. The composition is balanced and asymmetrical, using wide margins of white space to emphasize the professional subject and modern office architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnW8yUrvglw6j-0G5Ze9P6zRQMEO3TPh1vgdS0TTJgDz2HSb39vOR1k3vQjnEluECAzpnIpgsWWEC5fSADsmOco2RrIvu8QTeDi2bEJzZy9qy5RC7EE0tfgGxiJM7NIRay8yUZDDFqHqknAybzFaypsXn87qcSrx0iFPSGMJpZ7m52vuSQCV97bp6xImjQkqb1wLw5djr2NRLs9VDpBe_2q5E7iAQM3lF2nRPjvmGtwNngS-IAwevCCK4XRZClB1kDX3mcu5o3-OgZ"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Sophia Rossi</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Associate</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Employment Law</span>
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Compliance</span>
+</div>
+</article>
+<!-- Profile Card 7 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A portrait of a male attorney in his 30s, wearing a modern slim-fit navy suit, standing before a large window with a subtle view of an architectural courtyard. The lighting is soft and natural, creating a serene yet professional atmosphere. The design reflects a modern editorial influence with high contrast and a disciplined grid, evoking the feeling of a prestigious legal office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiyuhXZ-hKPUxonZslLrgyRjcSvkNp25s2cf8oZPWxHS3n4bffrYINO4nPSY2NopVwwG8wPvS35v3PNvc6VFPOSPQ4iHsiGwXBNnyuW-ADQQb5G6R_6nVCdS8Qw_HlJjaU6rnlNraldH27VFNFUqfG0BWfWJbxq9Gye0NOJ6UFR23j0p7fM2a-KH2hVWz2LVta-Dmm1E01UEhDNqTxV1nHS1cQUTbDoFfJJywbM_Xk5J1phqBlazNvDAGKxeWcBlVaLhm33Fr81qPv"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">David Chen</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Partner</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Venture Capital</span>
+</div>
+</article>
+<!-- Profile Card 8 -->
+<article class="attorney-card group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-container">
+<img class="attorney-image w-full h-full object-cover transition-transform duration-700" data-alt="A high-end editorial portrait of a senior female partner with an air of sophisticated intelligence, wearing a classic white silk blouse and gold jewelry. The setting is a minimalist corporate suite with deep shadows and warm highlights. The aesthetic is anchored in authority and heritage, emphasizing the intellectual rigor required for high-net-worth estate planning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXqq_OX2PHSHLkiB-tOLlZsVXCdEAE_oysfYuXwsttNQbwljgPtyhQxKHwP5XgRkPUw6jKVfkLErmMa-2sPkYY58M3IlMDssQ1D4Om1VGermINUfn-dZr5-1QjLPPJUdehNlHzHHSaSYjm6F_ax602TNS59AfbHOBDAaK96QzDC3QWiM3r1dScdV9AXOACwq0GJAnVETd15dcihMIo3-5aMzEpiU-3ULLSu467SDD1alTTp_7n7ekO716X8wMk1-YuLIdEp4sOFG_3"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Isabella Vance</h3>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-4">Senior Associate</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Trusts & Estates</span>
+<span class="px-2 py-1 bg-surface-container-low text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider">Philanthropy</span>
+</div>
+</article>
+</div>
+<div class="mt-20 flex justify-center">
+<button class="flex items-center gap-4 text-secondary hover:text-primary transition-all group font-label-lg text-label-lg uppercase tracking-widest">
+                    Load more distinguished counsel
+                    <div class="w-12 h-px bg-secondary group-hover:w-20 transition-all duration-500"></div>
+</button>
+</div>
+</section>
+<!-- Recruitment CTA -->
+<section class="mt-section-padding bg-surface-container-lowest py-20 border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Join Our Ranks.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto mb-10">
+                    We are always seeking exceptional legal talent to join our multi-disciplinary teams in New York, London, and Hong Kong.
+                </p>
+<a class="inline-block border border-outline-variant px-10 py-4 font-label-lg text-label-lg uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all" href="#">
+                    Explore Careers
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding bg-surface-container-lowest dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-4">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-on-surface mb-6">
+                    Vanguard & Co.
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-8">
+                    Providing strategic legal counsel for global enterprises and private individuals since 1924.
+                </p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6">Firm</h4>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">About Us</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Attorneys</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Insights</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Legal Notice</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Accessibility</a></li>
+</ul>
+</div>
+<div class="md:col-span-4 md:text-right">
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6">Subscribe</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Receive our quarterly legal insights and firm updates.</p>
+<div class="flex flex-col md:items-end">
+<div class="w-full max-w-xs relative group">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 outline-none font-body-md focus:border-secondary transition-colors" placeholder="Email Address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-secondary hover:text-primary">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="md:col-span-12 mt-20 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-label-md text-label-md text-on-surface-variant opacity-60">
+                    © 2024 Vanguard & Co. LLP. Attorney Advertising. Prior results do not guarantee a similar outcome.
+                </p>
+<div class="flex gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary" href="#">Sitemap</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth hover interactions and simple filtering logic placeholder
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.attorney-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    // Visual feedback is handled via Tailwind classes
+                });
+            });
+
+            // Sticky nav background transition
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    header.classList.add('shadow-md');
+                } else {
+                    header.classList.remove('shadow-md');
+                }
+            });
+        });
+    </script>
+</body></html>
